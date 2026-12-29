@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [5.5.5](https://github.com/graasp/graasp-ui/compare/v5.5.4...v5.5.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** remove unused @graasp/translations peer dependency ([#1187](https://github.com/graasp/graasp-ui/issues/1187)) ([c1a5b5e](https://github.com/graasp/graasp-ui/commit/c1a5b5e720ac07f98bca4592fd418db7a36828ec))
+
 ## [5.5.4](https://github.com/graasp/graasp-ui/compare/v5.5.3...v5.5.4) (2025-06-16)
 
 
