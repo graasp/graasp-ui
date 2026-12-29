@@ -1808,7 +1808,7 @@ __metadata:
     husky: "npm:9.1.7"
     interweave: "npm:13.1.0"
     jsdom: "npm:25.0.1"
-    katex: "npm:0.16.22"
+    katex: "npm:0.18.2"
     lodash.truncate: "npm:4.4.2"
     lucide-react: "npm:0.468.0"
     playwright: "npm:1.66.1"
@@ -1844,7 +1844,7 @@ __metadata:
     "@mui/lab": ^6
     "@mui/material": ^6
     i18next: ^22.4.15 || ^23.0.0 || ^24.0.0
-    katex: 0.16.21
+    katex: 0.18.2
     lucide-react: ^0
     react: ^18.0.0
     react-dom: ^18.0.0
@@ -9464,14 +9464,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"katex@npm:0.16.22":
-  version: 0.16.22
-  resolution: "katex@npm:0.16.22"
+"katex@npm:0.18.2":
+  version: 0.18.2
+  resolution: "katex@npm:0.18.2"
   dependencies:
     commander: "npm:^8.3.0"
   bin:
     katex: cli.js
-  checksum: 10/fdb8667d9aa971154502b120ba340766754d202e3d3e322aca0a96de27032ad2dbb8a7295d798d310cd7ce4ddd21ed1f3318895541b61c9b4fdf611166589e02
+  checksum: 10/13c4c65ba80135d84fb2d34840092d191f3737a8d0623aadf70bd5d1cbcc091aa0e3e423123aa06ae8c518c35eb7c939461ff3740f9425998392d919f65bd063
   languageName: node
   linkType: hard
 
