@@ -10,7 +10,7 @@ on:
 jobs:
   test:
     timeout-minutes: 20
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # the locked playwright version does not support ubuntu 26.04
     concurrency:
       group: storybook-tests-${{ github.head_ref || github.ref }}
       # we do not cancel the workflows in progress as the runs are quite fast.
